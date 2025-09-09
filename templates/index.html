@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Removal</title>
+</head>
+
+<style>
+    * {
+        padding: 5px;
+
+    }
+
+    #box {
+        background-color: aliceblue;
+        border: 2px;
+        border-color: black;
+
+    }
+
+    img {
+        height: 400px;
+    }
+</style>
+
+<body>
+    <h1>BACKGROUND REMOVER ASSIGNMENT</h1>
+    <h2>Upload an image to remove the background</h1>
+        <hr>
+        <div id="box">
+            <form action="/remove_background" method="post" enctype="multipart/form-data">
+                <input type="file" name="image" accept="image/*">
+                <button type="submit">Upload</button>
+            </form>
+        </div>
+        <hr>
+        <img src="/static/output.png" alt="Processed Image">
+</body>
+
+</html>
